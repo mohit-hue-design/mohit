@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WatchHub - Your Ultimate Watch Guide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>WatchHub</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#guides">Guides</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <div class="hero">
+            <h2>Timeless Elegance</h2>
+            <p>Discover the world of watches – from classic to modern.</p>
+            <img src="https://via.placeholder.com/800x400?text=Featured+Watch" alt="Featured Watch">
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Watches</h2>
+        <p>Watches have evolved from sundials to smartwatches. The first mechanical watches appeared in the 16th century, revolutionizing timekeeping.</p>
+    </section>
+
+    <section id="gallery">
+        <h2>Watch Gallery</h2>
+        <div class="grid">
+            <img src="https://via.placeholder.com/300x300?text=Rolex" alt="Rolex">
+            <img src="https://via.placeholder.com/300x300?text=Omega" alt="Omega">
+            <img src="https://via.placeholder.com/300x300?text=Seiko" alt="Seiko">
+            <img src="https://via.placeholder.com/300x300?text=Smartwatch" alt="Smartwatch">
+        </div>
+    </section>
+
+    <section id="guides">
+        <h2>Buying & Maintenance Guides</h2>
+        <article>
+            <h3>How to Choose a Watch</h3>
+            <p>Consider style, movement (quartz vs. automatic), and budget. Automatic watches wind via wrist motion.</p>
+        </article>
+        <article>
+            <h3>Maintenance Tips</h3>
+            <p>Clean regularly, service every 3-5 years, and store in a cool, dry place.</p>
+        </article>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            <label for="message">Message:</label>
+            <textarea id="message" name="message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 WatchHub. All rights reserved.</p>
+    </footer>
+</body>
+</html>
